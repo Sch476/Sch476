@@ -9,7 +9,6 @@ I'm a 2026 CS grad from Kolkata. I build practical tools with Python, FastAPI an
 |---|---|---|
 | [MediSync](https://github.com/Sch476/MediSync) | AI middleware for Indian healthcare: reads scanned insurance policies and medical records with OCR, answers questions with RAG and suggests claim decisions in 10 Indian languages, in under 60 seconds | FastAPI, React, MongoDB, ChromaDB, OCR, LLM APIs |
 | [CDC Pipeline](https://github.com/Sch476/CDC-Pipeline) | Streams row-level changes from PostgreSQL through Kafka into a DuckDB warehouse (Bronze, Silver, Gold) with SCD Type-2 history and a Streamlit monitor | PostgreSQL, Kafka, dbt, Airflow, DuckDB |
-| [k8s-triage](https://github.com/Sch476/k8s-triage) | Reads Kubernetes events exported as OpenTelemetry logs, filters noise and diagnoses failure patterns like crash-loops, bad deploys and capacity issues | Python, OpenTelemetry, Kubernetes |
 | [SmartCourierNet](https://github.com/Sch476/SmartCourierNet) | Full-stack courier logistics app: hubs, package assignment and courier tracking | FastAPI, React, Tailwind, SQLite |
 | [Smart Street Parking (SIH)](https://github.com/Sch476/SIH1515) | Team hackathon app: CCTV-based parking availability and reservations | React Native, Expo |
 
