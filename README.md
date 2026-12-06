@@ -1,34 +1,32 @@
-<h1 align="center">Hi 👋, I'm Sayantan Choudhury</h1>
-<h3 align="center">I am a Front - End Developer, Open Source Contributor and a Software Tester </h3>
+<h1 align="center">Hi, I'm Sayantan Choudhury</h1>
+<h3 align="center">Software engineer building AI apps, Python backends and data pipelines</h3>
 
+I'm a 2026 CS grad from Kolkata. I build practical tools with Python, FastAPI and LLMs, and I care a lot about software that actually works: I've also logged 4,000+ hours of professional testing on Testlio, Test IO and uTest.
 
-<p align="center">
-  <img src="https://camo.githubusercontent.com/c1dcb74cc1c1835b1d716f5051499a2814c683c806b15f04b0eba492863703e9/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966" width="450" alt="Profile Picture"/>
-</p>
+## What I've built
 
-# 💫 About Me:
-🌱 I’m currently learning DB, React and DSA<br><br>👯 I’m looking to collaborate on different open source projects<br><br>🤝 I’m seeking for internship opportunities<br><br>📫You can contact with me : sayantanchr13@gmail.com
+| Project | What it does | Stack |
+|---|---|---|
+| [MediSync](https://github.com/Sch476/MediSync) | AI middleware for Indian healthcare: reads scanned insurance policies and medical records with OCR, answers questions with RAG and suggests claim decisions in 10 Indian languages, in under 60 seconds | FastAPI, React, MongoDB, ChromaDB, OCR, LLM APIs |
+| [CDC Pipeline](https://github.com/Sch476/CDC-Pipeline) | Streams row-level changes from PostgreSQL through Kafka into a DuckDB warehouse (Bronze, Silver, Gold) with SCD Type-2 history and a Streamlit monitor | PostgreSQL, Kafka, dbt, Airflow, DuckDB |
+| [k8s-triage](https://github.com/Sch476/k8s-triage) | Reads Kubernetes events exported as OpenTelemetry logs, filters noise and diagnoses failure patterns like crash-loops, bad deploys and capacity issues | Python, OpenTelemetry, Kubernetes |
+| [SmartCourierNet](https://github.com/Sch476/SmartCourierNet) | Full-stack courier logistics app: hubs, package assignment and courier tracking | FastAPI, React, Tailwind, SQLite |
+| [Smart Street Parking (SIH)](https://github.com/Sch476/SIH1515) | Team hackathon app: CCTV-based parking availability and reservations | React Native, Expo |
 
+## Work with me
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sayantan-choudhury) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/sayantanchr13) 
+- **Need a chatbot over your documents?** Get the [RAG Chatbot Starter Kit](https://contra.com/products/mTVMPhw5-rag-chatbot-starter-kit-chat-with-your-pd-fs-fast-api) (FastAPI + ChromaDB + Streamlit, cites the page for every answer), or hire me to build a custom one.
+- **Freelance:** RAG chatbots, FastAPI backends, data pipelines and manual QA testing. Find me on [Contra](https://contra.com/sayantan_choudhury_ujc0odwp) and [Fiverr](https://www.fiverr.com/sayantanchr13).
+- **Open to full-time** software engineering roles (backend, AI/ML, data), remote or in India.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Sch476&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Sch476&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sch476&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## Tech I use
 
-[![Sch476's GitHub | Stats](https://stats.quine.sh/Sch476/github?theme=dark)](https://quine.sh?utm_source=widgets&utm_campaign=Sch476)
-[![Sch476's GitHub | Dependencies](https://stats.quine.sh/Sch476/dependencies?theme=dark)](https://quine.sh?utm_source=widgets&utm_campaign=Sch476)
+- **Languages:** Python, JavaScript, Java, SQL, C
+- **Backend and AI:** FastAPI, Node.js, Express, LangChain, ChromaDB, RAG, OCR, LLM APIs
+- **Data:** PostgreSQL, MongoDB, Kafka, dbt, Airflow, DuckDB, Streamlit
+- **Frontend:** React, React Native, Tailwind CSS
+- **Testing:** functional, exploratory and regression testing for web and mobile
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Sch476&theme=monokai&no-frame=false&no-bg=false&margin-w=4)
+## Contact
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Sch476&limit=5&theme=radical&combine_all_yearly_contributions=true)
-
-#### 🎖️ Badges
-[![An image of @sch476's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/sch476)](https://holopin.io/@sch476)
-
+[LinkedIn](https://linkedin.com/in/sayantan-choudhury) · [X](https://twitter.com/sayantanchr13) · sayantanchr13@gmail.com
