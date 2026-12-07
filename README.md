@@ -14,7 +14,7 @@ I'm a 2026 CS grad from Kolkata. I build practical tools with Python, FastAPI an
 
 ## Work with me
 
-- **Need a chatbot over your documents?** Get the [RAG Chatbot Starter Kit](https://contra.com/products/mTVMPhw5-rag-chatbot-starter-kit-chat-with-your-pd-fs-fast-api) (FastAPI + ChromaDB + Streamlit, cites the page for every answer), or hire me to build a custom one.
+- **Need a chatbot over your documents?** Get the RAG Chatbot Starter Kit on [Gumroad](https://sayantan53.gumroad.com/l/rag-chatbot-kit) or [Contra](https://contra.com/products/mTVMPhw5-rag-chatbot-starter-kit-chat-with-your-pd-fs-fast-api) (FastAPI + ChromaDB + Streamlit, cites the page for every answer), or hire me to build a custom one.
 - **Freelance:** RAG chatbots, FastAPI backends, data pipelines and manual QA testing. Find me on [Contra](https://contra.com/sayantan_choudhury_ujc0odwp) and [Fiverr](https://www.fiverr.com/sayantanchr13).
 - **Open to full-time** software engineering roles (backend, AI/ML, data), remote or in India.
 
